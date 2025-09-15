@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUD_Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"   />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <h2 class="webname">CRUD(Create , Read , Update , Delete)</h2>
+      <header>
+        <div class="perform">
+        <button class="addbtn" onclick="addpeople()">Add people</button>
+        
+          <input type="text" placeholder="search" id="search" oninput="searching()"/>
+        </div>
+        
+        <!-- <button id="logoutbtn">Log Out</button> -->
+      </header>
+    </nav>
+      <div class="content">
+        <table class="heading">
+          <thead>
+          <tr>
+            <th>No.</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Address</th>
+            <th>Mobile No.</th>
+            <th colspan="2">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- <tr>
+            <td>1</td>
+            <td>Amit</td>
+            <td>amit@gmail.com</td>
+            <td>Ranchi</td>
+            <td>1234567890</td>
+            <td><button class="updatebtn">Update</button></td>
+            <td><button class="deletebtn">Delete</button></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>cmit</td>
+            <td>cmit@gmail.com</td>
+            <td>canchi</td>
+            <td>4234567890</td>
+            <td><button class="updatebtn">Update</button></td>
+            <td><button class="deletebtn">Delete</button></td>
+            
+          </tr>
+        
+          <tr>
+            <td>5</td>
+            <td>dmit</td>
+            <td>dmit@gmail.com</td>
+            <td>danchi</td>
+            <td>5234567890</td>
+            <td><button class="updatebtn">Update</button></td>
+            <td><button class="deletebtn">Delete</button></td>
+          </tr> -->
+        </tbody>
+        </table>
+        
+      </div>
+    </div>
+      <div class="form">
+       <div class="form_header">
+        <h3 class="form_heading">Add New People</h3>
+       
+        <div id="close" onclick="closebtn()"> <i class="fa-solid fa-xmark"></i> </div>
+       </div>
+        
+        <form action="#" id="form_start">
+          <label for="name" >Name</label>
+          <input type="text" id="name" name="name" required>
+          <label for="email">Email</label> <span class="emailAlert">Email id already exist!</span>
+          <input type="email" id="email" name="email" required>
+          <label for="address">Address</label>
+          <input type="text"  id="address" name="address" required>
+          <label for="mobile">Mobile No.</label> <span class="mobileAlert">Mobile no. already exist!</span>
+          <input type="number" id="mobile" name="mobile" required>
+          
+            <button class="submit" type="submit" id="submit" name="submit">Submit</button>
+           
+         
+        </form>
+        <div class="circular_div">
+          <div class="circular">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Succesfully Added!</span>
+          </div>
+          <button class="circular_button" onclick="addpeople()"> Add more</button>
+        </div>
+      </div>
+    <script src="script.js"></script>
+  </body>
+</html>

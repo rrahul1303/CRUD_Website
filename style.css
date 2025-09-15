@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    position: relative;
+}
+.container{
+    position: absolute;
+    z-index: -1;
+    width: 100%;
+}
+nav{
+    width: 100%;
+    position: fixed;
+    z-index: 1;
+}
+h2{
+    text-align: center;
+    color: rgb(128, 255, 0);
+    padding: 20px;
+    background-color: black;
+    
+}
+header{
+    height: 60px;
+    width: 100%;
+    background-color: antiquewhite;
+   
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+.addbtn{
+    height: 40px;
+    width: 120px;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: green;
+    font-size: 15px;
+    margin: 20px;
+}
+input{
+    height: 40px;
+    width: 350px;
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+    font-size: 16px;
+}
+#logoutbtn{
+    height: 40px;
+    width: 120px;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: rgb(162, 26, 5);
+    font-size: 15px;
+    margin: 20px;
+}
+thead  {
+    border: 1px solid black;
+}
+.content{
+    width: 100%;
+    position: absolute;
+    top: 125px;
+}
+table{
+   
+    width: 100%;
+    height: auto;
+}
+tr{
+   
+    text-align: center;
+}
+th{
+    
+    font-size: 20px;
+   
+    padding: 10px;
+}
+td{
+   
+    padding: 7px ;
+}
+td button{
+    padding: 5px 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    
+}
+tr:nth-child(even) {
+    background-color: #D6EEEE;
+  }
+  .updatebtn{
+    background-color: rgb(118, 185, 51);
+  }
+.deletebtn{
+    background-color: rgb(225, 50, 23);
+}
+
+.form{
+    height: 450px ;
+    width:430px ;
+    border: none;
+    box-shadow: 2px 2px 10px 3px black;
+    position: absolute;
+    z-index: 2;
+    background-color: aliceblue;
+    border-radius: 20px;
+    margin-top: 60px;
+    margin-left: 420px;
+    display: none;
+}
+.form_header{
+    position:relative;
+   
+    height: 50px;
+    background-color: black;
+   border-top-left-radius: 20px;
+   border-top-right-radius: 20px;
+}
+#close{
+    background-color:  rgb(225, 50, 23);;
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    cursor: pointer;
+    border-top-right-radius: 20px;
+    
+}
+i{
+    padding: 7px;
+    color: white;
+}
+
+form{
+    margin: 10px;
+    
+}
+.form input{
+    width: 100%;
+    background-color: #e2e7e7;
+    margin-bottom: 10px;
+}
+label{
+    font-size: 20px;
+   
+}
+
+.form_heading{
+    text-align: center;
+    color: rgb(128, 255, 0);
+    padding: 12px;
+  
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+}
+
+.submit{
+    padding: 10px 15px;
+    font-size: 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 20px;
+    text-align: center;
+    background-color: rgb(118, 185, 51);
+    margin-left: 160px;
+}
+
+.close{
+    background-color: rgb(225, 50, 23);
+}
+.emailAlert , .mobileAlert{
+    color: red;
+    margin-left: 20px;
+    display: none;
+}
+.circular_div{
+    
+     
+        height: 399px;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        
+        display: flex;
+        row-gap: 30px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+       text-align: center;
+       display: none;
+       
+
+}
+.circular{
+    position: relative;
+    height: 210px;
+    width: 210px;
+    border-radius: 50%;
+    background-color: #16b31c;
+    background: conic-gradient(#16b31c 3deg, #ededed 0deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.circular::before{
+   content: "";
+   position: absolute;
+    height: 200px;
+   width: 200px;
+   border-radius: 50%;
+   background-color: #fff;
+}
+.circular i{
+color: green;
+
+position: absolute;
+
+padding: 20px;
+font-size: 80px;
+}
+.circular span{
+    position: absolute;
+    top:150px;
+    color: green;
+}
+.circular_button{
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background-color: green;
+}
